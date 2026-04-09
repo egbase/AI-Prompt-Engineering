@@ -1,0 +1,21 @@
+# AI Operations: Prompt Engineering Library
+
+This document showcases my ability to leverage Large Language Models (LLMs) to automate complex administrative and analytical tasks.
+
+## 1. Automated Strategic Summarization
+**Goal:** Transform raw, unstructured operational data into a structured executive summary.
+
+**The Prompt:**
+> "Act as a Senior Data Analyst. I will provide raw performance data from 2021-2025. Your task is to identify the top 3 growth trends, any statistical anomalies, and format the output into a Markdown table suitable for a board-level report. Use a professional, objective tone."
+
+## 2. SOP Generation (Standard Operating Procedures)
+**Goal:** Rapidly create training manuals for new virtual assistants or case managers.
+
+**The Prompt:**
+> "Analyze the following workflow for [Task Name]. Create a step-by-step SOP that includes: 1. Objective, 2. Prerequisite Tools, 3. Step-by-step Instructions, and 4. Error-handling protocols. Ensure the language is clear for a non-technical audience."
+
+## 3. Data Cleaning Logic
+**Goal:** Using AI to generate Python code for data standardization.
+
+**The Prompt:**
+> "Write a Python script using Pandas to clean a CSV file. The script should: Remove duplicate entries, format all dates to YYYY-MM-DD, and fill missing values in the 'Category' column with 'Uncategorized'."
